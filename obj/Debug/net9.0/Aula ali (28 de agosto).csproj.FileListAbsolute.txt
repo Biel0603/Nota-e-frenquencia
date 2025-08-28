@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\bin\Debug\net9.0\Aula ali (28 de agosto).exe
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\bin\Debug\net9.0\Aula ali (28 de agosto).deps.json
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\bin\Debug\net9.0\Aula ali (28 de agosto).runtimeconfig.json
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\bin\Debug\net9.0\Aula ali (28 de agosto).dll
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\bin\Debug\net9.0\Aula ali (28 de agosto).pdb
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\Aula ali (28 de agosto).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\Aula ali (28 de agosto).AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\Aula ali (28 de agosto).AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\Aula ali (28 de agosto).csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\Aula ali (28 de agosto).dll
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\refint\Aula ali (28 de agosto).dll
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\Aula ali (28 de agosto).pdb
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\Aula ali (28 de agosto).genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Documentos\Aula ali (28 de agosto)\obj\Debug\net9.0\ref\Aula ali (28 de agosto).dll

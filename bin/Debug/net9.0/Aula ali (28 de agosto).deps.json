@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Aula ali (28 de agosto)/1.0.0": {
+        "runtime": {
+          "Aula ali (28 de agosto).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Aula ali (28 de agosto)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
